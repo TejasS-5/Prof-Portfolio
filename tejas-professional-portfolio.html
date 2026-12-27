@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b0c0f">
   <meta name="description" content="Tejas Sontakke — Computer Engineering student focused on software engineering, cloud computing, DevOps and Generative AI.">
-  <title>Tejas Sontakke — Software Engineer | Cloud Engineer</title>
+  <title>Tejas Sontakke — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,9 +19,9 @@
       --muted: #a0a4ad;
       --subtle: #6f7580;
       --line: rgba(255,255,255,.10);
-      --accent: #c7b8a1;
-      --accent-strong: #e4d5bd;
-      --green: #9bc7a7;
+      --accent: #10a37f;
+      --accent-strong: #1db88a;
+      --green: #10a37f;
       --max: 1160px;
       --radius: 18px;
       --shadow: 0 24px 80px rgba(0,0,0,.28);
@@ -41,8 +41,8 @@
       color-scheme: light;
       --bg: #f5f4f1; --surface: #fff; --surface-2: #eeece7;
       --text: #17191d; --muted: #5f646d; --subtle: #858991;
-      --line: rgba(20,22,26,.12); --accent: #76644d;
-      --accent-strong: #594831; --green: #39744a;
+      --line: rgba(20,22,26,.12); --accent: #0d8f6f;
+      --accent-strong: #087a5e; --green: #0d8f6f;
       --shadow: 0 24px 80px rgba(25,25,25,.08);
       background: radial-gradient(ellipse at 78% 4%, rgba(118,100,77,.09), transparent 28rem), var(--bg);
     }
@@ -177,6 +177,15 @@
     .project-links { display: flex; gap: 17px; margin-top: 20px; }
     .text-link { font-size: 11px; font-weight: 700; color: var(--accent-strong); display: inline-flex; align-items: center; gap: 7px; }
     .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .github-panel { padding: 25px; overflow: hidden; }
+    .github-panel-top { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 22px; }
+    .github-panel-top h3 { font-size: 15px; }
+    .github-panel-top p { color: var(--muted); font-size: 11px; margin-top: 4px; }
+    .github-chart-wrap { width: 100%; overflow-x: auto; padding: 14px 4px 8px; }
+    .github-chart { display: block; width: 100%; min-width: 650px; height: auto; }
+    .github-chart-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 14px; color: var(--subtle); font: 10px "DM Mono", monospace; }
+    .github-chart-caption a { color: var(--accent-strong); }
     .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
     .skill-group { padding: 22px; }
     .skill-group .group-icon { width: 35px; height: 35px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 9px; color: var(--accent); margin-bottom: 18px; }
@@ -240,7 +249,7 @@
       .section-intro { margin-top: 15px; }
       .about-grid, .journey, .contact-panel { grid-template-columns: 1fr; gap: 15px; }
       .about-copy { padding: 25px; }
-      .projects-grid { grid-template-columns: 1fr; }
+      .github-panel { padding: 18px; }\n      .github-panel-top { align-items: flex-start; flex-direction: column; }\n      .projects-grid { grid-template-columns: 1fr; }
       .project-body p { min-height: 0; }
       .skills-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
       .skill-group { padding: 17px; }
@@ -300,7 +309,7 @@
             <div class="hero-roles">
               <span class="role-chip">SOFTWARE ENGINEERING</span>
               <span class="role-chip">CLOUD & DEVOPS</span>
-              <!-- <span class="role-chip">GENERATIVE AI</span> -->
+              <span class="role-chip">GENERATIVE AI</span>
             </div>
             <div class="hero-buttons">
               <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
@@ -384,6 +393,42 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="activity">
+      <div class="container reveal">
+        <div class="section-head">
+          <div><div class="eyebrow">Consistency in progress</div><h2 class="section-title">Code. Commit. <span class="accent">Repeat.</span></h2></div>
+          <p class="section-intro">A snapshot of my public GitHub contribution activity — a small view into the work, experiments and learning happening over time.</p>
+        </div>
+        <div class="panel github-panel">
+          <div class="github-panel-top">
+            <div>
+              <h3>GitHub contribution graph</h3>
+              <p>Public contribution history for @TejasS-5</p>
+            </div>
+            <a class="button small" href="https://github.com/TejasS-5" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a>
+          </div>
+          <div class="github-chart-wrap">
+            <img
+              class="github-chart"
+              src="https://ghchart.rshah.org/10a37f/TejasS-5"
+              alt="GitHub contribution calendar for TejasS-5"
+              loading="lazy"
+              onerror="this.style.display='none'; document.getElementById('githubChartFallback').hidden=false;"
+            >
+            <p id="githubChartFallback" class="muted" hidden>
+              The contribution chart could not load right now. Visit
+              <a class="text-link" href="https://github.com/TejasS-5" target="_blank" rel="noopener noreferrer">my GitHub profile ↗</a>
+              to see the latest activity.
+            </p>
+          </div>
+          <div class="github-chart-caption">
+            <span>LESS ACTIVITY <span aria-hidden="true">□ ▧ ▨ ■</span> MORE ACTIVITY</span>
+            <a href="https://github.com/TejasS-5?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noopener noreferrer">Explore contribution history ↗</a>
+          </div>
         </div>
       </div>
     </section>
